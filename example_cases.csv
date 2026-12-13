@@ -1,0 +1,5 @@
+name,current_age,starting_balance,retirement_age,monthly_contribution,annual_return,shock_fraction,monthly_spending_after_tax,monthly_income_after_tax
+Keep saving $500 to 67,52,40000,67,500,0,0.20,3000,2200
+Raise savings to $800 to 67,52,40000,67,800,0,0.20,3000,2200
+Save $800 and retire at 69,52,40000,69,800,0,0.20,3000,2200
+Save $800 to 67 with a 4% scenario,52,40000,67,800,0.04,0.20,3000,2200

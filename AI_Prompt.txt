@@ -1,0 +1,18 @@
+Read the fictional 401(k) match from Chapter 1
+
+Plan excerpt
+
+Fictional plan excerpt dated October 1, 2026. The employer contributes 50 cents per dollar on employee contributions up to 6% of eligible pay. Eligible employees who participate are fully vested in employer contributions. The Balance 2040 Fund shows a 0.18% annual expense ratio. The Broad Stock Fund shows 0.05%. These are fund expenses. The excerpt does not state the plan administration fee. Maya has $5,000 in eligible pay for the month and contributes $500. Assume the match is calculated each month.
+
+Prompt
+
+Use only the plan excerpt above. List Maya's eligible pay, the part of her contribution that earns a match, the employer match for this month, and both fund expense ratios. Show the arithmetic. Mark the plan administration fee as unknown if the excerpt does not state it. Keep the answer to this month and this plan.
+
+Illustrative answer, checked by hand
+
+Maya's eligible pay is $5,000. The match applies to $300 of the $500 she contributes. The employer adds $150. The annual fund expense ratios are 0.18% and 0.05%. The plan administration fee is unknown.
+
+$5,000 × 6% = $300. The smaller of $300 and $500 is $300.
+$300 × 50% = $150.
+
+Use fictional facts or a redacted excerpt. Keep names, addresses, account numbers, and login details out of prompts.
